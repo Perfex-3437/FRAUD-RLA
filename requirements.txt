@@ -1,0 +1,7 @@
+pandas
+numpy
+gymnasium
+xgboost
+joblib
+scikit-learn
+stable-baselines3
