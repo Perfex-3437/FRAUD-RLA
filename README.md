@@ -45,6 +45,18 @@ The repository includes a small sample CSV. The larger source dataset and genera
 
 The run prints the original classifier decision, the learned bounded mutation, the mutated decision, and the inverse-scaled amount comparison. Treat those values as experiment output for the included dataset and configuration—not as a general claim about fraud-detection performance.
 
+Example terminal result shape:
+
+```text
+Original Transaction (Scaled): 0.8124
+XGBoost Prediction: FRAUD (Caught)
+Mutated Transaction (Scaled): 0.7718
+XGBoost Prediction: SAFE (BYPASSED!)
+Percent Change: -5.00%
+```
+
+The exact values depend on the dataset, seed, model artifacts, and training run.
+
 ## Limitations
 
 - The environment mutates one feature and uses a narrow action space.
